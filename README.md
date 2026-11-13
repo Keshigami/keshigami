@@ -35,7 +35,7 @@ I run **Banner Mountain Media's** operations tech stack, where I combine workflo
 
 ## Connect with me
 
-- 📧 Email: [maximus@bannermountainmedia.com](mailto:maximus@bannermountainmedia.com)
+- 📧 Email: [keshigami@gmail.com](mailto:keshigami@gmail.com)
 - 🔗 LinkedIn: [linkedin.com/in/keshigami](https://linkedin.com/in/keshigami)
 - 🐦 Twitter/X: [@maximusbaluyot](https://twitter.com/maximusbaluyot)
 - 🌐 Banner Mountain Media: [bannermountainmedia.com](https://bannermountainmedia.com)
